@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Primary meta tags -->
+  <meta name="title" content="MAGFIND-CXR: A Multi-Task VLM for Multi-View Grounding of Findings and Anatomy in Chest X-rays">
+  <meta name="description" content="Project page for MAGFIND-CXR, a chest X-ray vision-language model trained on four grounded tasks, with findings and anatomy grounded on frontal and lateral views.">
+  <meta name="keywords" content="chest X-ray, medical VLM, visual grounding, report generation, lateral views, multi-view, MAGFIND-CXR">
+  <meta name="author" content="Pablo Messina, Andrés Villa, Karen Sanchez, Juan León Alcázar, Carlos Hinojosa, Cecilia Besa, Denis Parra, Alvaro Soto, Bernard Ghanem">
+  <meta name="robots" content="index, follow">
+  <meta name="language" content="English">
+  <link rel="canonical" href="https://pablomessina.github.io/magfind-cxr/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="MAGFIND-CXR Project Page">
+  <meta property="og:title" content="MAGFIND-CXR: A Multi-Task VLM for Multi-View Grounding of Findings and Anatomy in Chest X-rays">
+  <meta property="og:description" content="A chest X-ray VLM that grounds findings and anatomy on frontal and lateral views.">
+  <meta property="og:url" content="https://pablomessina.github.io/magfind-cxr/">
+  <meta property="og:image" content="https://pablomessina.github.io/magfind-cxr/static/images/teaser.png">
+  <meta property="og:image:alt" content="MAGFIND-CXR answering finding and anatomy questions on a frontal and a lateral chest X-ray">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MAGFIND-CXR: Multi-View Grounding of Findings and Anatomy in Chest X-rays">
+  <meta name="twitter:description" content="A chest X-ray VLM that grounds findings and anatomy on frontal and lateral views.">
+  <meta name="twitter:image" content="https://pablomessina.github.io/magfind-cxr/static/images/teaser.png">
+
+  <!-- Citation metadata: add citation_pdf_url and the date once the paper is on arXiv -->
+  <meta name="citation_title" content="MAGFIND-CXR: A Multi-Task VLM for Multi-View Grounding of Findings and Anatomy in Chest X-rays">
+  <meta name="citation_author" content="Messina, Pablo">
+  <meta name="citation_author" content="Villa, Andrés">
+  <meta name="citation_author" content="Sanchez, Karen">
+  <meta name="citation_author" content="León Alcázar, Juan">
+  <meta name="citation_author" content="Hinojosa, Carlos">
+  <meta name="citation_author" content="Besa, Cecilia">
+  <meta name="citation_author" content="Parra, Denis">
+  <meta name="citation_author" content="Soto, Alvaro">
+  <meta name="citation_author" content="Ghanem, Bernard">
+
+  <meta name="theme-color" content="#2563eb">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+
+  <title>MAGFIND-CXR Project Page</title>
+
+  <link rel="icon" type="image/x-icon" href="static/images/favicon.ico">
+  <link rel="apple-touch-icon" href="static/images/favicon.ico">
+
+  <link rel="stylesheet" href="static/css/bulma.min.css">
+  <link rel="stylesheet" href="static/css/index.css">
+  <link rel="preload" href="static/css/bulma-carousel.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="static/css/bulma-slider.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="static/css/fontawesome.all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <link rel="preload" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript>
+    <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
+    <link rel="stylesheet" href="static/css/bulma-slider.min.css">
+    <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  </noscript>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <script defer src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script defer src="static/js/fontawesome.all.min.js"></script>
+  <script defer src="static/js/bulma-carousel.min.js"></script>
+  <script defer src="static/js/bulma-slider.min.js"></script>
+  <script defer src="static/js/index.js"></script>
+
+  <style>
+    /* Buttons for resources that are not released yet. */
+    .button.is-coming-soon { opacity: 0.55; cursor: default; pointer-events: none; }
+    .button.is-coming-soon .soon { font-size: 0.75em; margin-left: 0.4em; font-style: italic; }
+  </style>
+</head>
+<body>
+
+  <button class="scroll-to-top" onclick="scrollToTop()" title="Scroll to top" aria-label="Scroll to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <main id="main-content">
+    <section class="hero">
+      <div class="hero-body">
+        <div class="container is-max-desktop">
+          <div class="columns is-centered">
+            <div class="column has-text-centered">
+
+              <h1 class="title is-1 publication-title" style="font-weight: 800; color: #363636; margin-bottom: 30px;">
+                MAGFIND-CXR: A Multi-Task VLM for Multi-View Grounding of Findings and Anatomy in Chest X-rays
+              </h1>
+
+              <div class="is-size-5 publication-authors" style="line-height: 1.8;">
+                <span class="author-block">
+                  <a href="https://scholar.google.com/citations?user=dkOh4coAAAAJ&hl=en" target="_blank" style="color: #3273dc;">Pablo Messina</a><sup>1,2,3</sup>,
+                </span>
+                <span class="author-block">
+                  <a href="https://scholar.google.com/citations?user=UMoOUxkAAAAJ&hl=en" target="_blank" style="color: #3273dc;">Andrés Villa</a><sup>4</sup>,
+                </span>
+                <span class="author-block">
+                  <a href="https://scholar.google.com/citations?user=k7sOz3kAAAAJ&hl=en" target="_blank" style="color: #3273dc;">Karen Sanchez</a><sup>4</sup>,
+                </span>
+                <span class="author-block">
+                  <a href="https://scholar.google.com/citations?user=wHJ_cBIAAAAJ&hl=en" target="_blank" style="color: #3273dc;">Juan León Alcázar</a><sup>4</sup>,
+                </span>
+                <span class="author-block">
+                  <a href="https://scholar.google.com/citations?user=KP02_jwAAAAJ&hl=en" target="_blank" style="color: #3273dc;">Carlos Hinojosa</a><sup>4</sup>,
+                </span>
+                <span class="author-block">
+                  <!-- TODO: add Cecilia Besa's profile link -->
+                  Cecilia Besa<sup>1,3</sup>,
+                </span>
+                <span class="author-block">
+                  <a href="https://scholar.google.com/citations?user=aQ9TkcIAAAAJ&hl=en" target="_blank" style="color: #3273dc;">Denis Parra</a><sup>1,2,3</sup>,
+                </span>
+                <span class="author-block">
+                  <a href="https://scholar.google.com/citations?user=gOVVRk4AAAAJ&hl=en" target="_blank" style="color: #3273dc;">Alvaro Soto</a><sup>1,2</sup>,
+                </span>
+                <span class="author-block">
+                  <a href="https://scholar.google.com/citations?user=rVsGTeEAAAAJ&hl=en" target="_blank" style="color: #3273dc;">Bernard Ghanem</a><sup>4</sup>
+                </span>
+              </div>
+
+              <div class="is-size-5 publication-authors" style="margin-top: 15px; color: #4a4a4a;">
+                <span class="author-block"><sup>1</sup>Pontificia Universidad Católica de Chile,</span>
+                <span class="author-block"><sup>2</sup>CENIA,</span>
+                <span class="author-block"><sup>3</sup>iHEALTH,</span>
+                <span class="author-block"><sup>4</sup>King Abdullah University of Science and Technology (KAUST)</span>
+              </div>
+
+              <!-- Links: replace each "coming soon" button with a real link as it is released
+                   (remove is-coming-soon and the .soon span, set href). -->
+              <div class="column has-text-centered" style="margin-top: 20px;">
+                <div class="publication-links">
+                  <span class="link-block">
+                    <a class="external-link button is-normal is-rounded is-dark is-coming-soon" aria-disabled="true">
+                      <span class="icon"><i class="fas fa-file-pdf"></i></span>
+                      <span>Paper</span><span class="soon">coming soon</span>
+                    </a>
+                  </span>
+                  <span class="link-block">
+                    <a class="external-link button is-normal is-rounded is-dark is-coming-soon" aria-disabled="true">
+                      <span class="icon"><i class="ai ai-arxiv"></i></span>
+                      <span>arXiv</span><span class="soon">coming soon</span>
+                    </a>
+                  </span>
+                  <span class="link-block">
+                    <a class="external-link button is-normal is-rounded is-dark is-coming-soon" aria-disabled="true">
+                      <span class="icon"><i class="fab fa-github"></i></span>
+                      <span>Code</span><span class="soon">coming soon</span>
+                    </a>
+                  </span>
+                  <span class="link-block">
+                    <a class="external-link button is-normal is-rounded is-dark is-coming-soon" aria-disabled="true">
+                      <span class="icon"><i class="fas fa-database"></i></span>
+                      <span>Data</span><span class="soon">coming soon</span>
+                    </a>
+                  </span>
+                  <span class="link-block">
+                    <a class="external-link button is-normal is-rounded is-dark is-coming-soon" aria-disabled="true">
+                      <span class="icon">
+                        <img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" alt="Hugging Face" class="hf-icon" />
+                      </span>
+                      <span>Models</span><span class="soon">coming soon</span>
+                    </a>
+                  </span>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Teaser: Fig. 1 of the paper -->
+    <section class="hero teaser">
+      <div class="container is-max-desktop">
+        <div class="hero-body">
+          <img src="static/images/teaser.png" alt="MAGFIND-CXR answering a finding question and locating the cardiac silhouette on a frontal and a lateral view of one MIMIC-CXR test study, and an LLM agent writing the report with MAGFIND-CXR as a tool" style="width: 100%; margin-bottom: 15px; border-radius: 8px;">
+          <h2 class="subtitle has-text-centered" style="margin-bottom: 40px;">
+            <strong>One test study, two views, one model.</strong> Left: MAGFIND-CXR answers a question
+            about a named finding with the image evidence and a verdict (FCRG), and locates and describes
+            an anatomical region on both the frontal and the lateral view (AGRG; solid boxes: MAGFIND-CXR,
+            dashed: reference). Right: a text-only LLM agent writes the report for the same study; a
+            classifier ensemble decides which findings are reported, and MAGFIND-CXR's answers about them
+            describe each one.
+          </h2>
+        </div>
+      </div>
+    </section>
+
+    <!-- Abstract (the paper's, with its numbers written out) -->
+    <section class="section hero is-light">
+      <div class="container is-max-desktop">
+        <div class="columns is-centered has-text-centered">
+          <div class="column is-four-fifths">
+            <h2 class="title is-3">Abstract</h2>
+            <div class="content has-text-justified">
+              <p>
+                A chest X-ray report can be fluent and still unverifiable: current vision-language models
+                state findings without pointing to the image evidence behind them, and the grounding data
+                that could teach them is scarce, mostly frontal, and mostly abnormal. We present MAGFIND-CXR,
+                a chest X-ray model trained jointly on four grounded tasks: phrase grounding, grounded report
+                generation, anatomy-grounded report generation, which we extend to lateral views and four
+                datasets, and a new task, finding-conditioned report generation, in which the model describes
+                the image evidence for one named finding before stating whether it is present, including when
+                it is not. We build their data from 579,501 reports of four public datasets, with
+                LLM-extracted finding and anatomy descriptions, anatomy boxes on both views, and report labels
+                for 79 classes, extend phrase grounding to 14 datasets, and train with a hierarchical,
+                error-driven curriculum. MAGFIND-CXR localizes anatomy on lateral views almost as well as on
+                frontal ones, where compared models largely fail (IoU 0.552 vs. at most 0.059), answers
+                finding questions more accurately than report-generation models (balanced accuracy 0.797 vs.
+                0.685), and achieves the highest macro phrase-grounding IoU across 14 datasets. Used as a
+                tool, it lets a text-only LLM agent, with a classifier ensemble deciding which findings to
+                report, write better reports than the same LLM reading the images (average score 57.8 vs.
+                47.6). We will release code, data, labels, and checkpoints.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Acknowledgments (same text as the paper) -->
+    <section class="section hero">
+      <div class="container is-max-desktop">
+        <div class="columns is-centered has-text-centered">
+          <div class="column is-four-fifths">
+            <h2 class="title is-3">Acknowledgments</h2>
+            <div class="content has-text-justified">
+              <p>
+                P. Messina was supported by the ANID Scholarship Program (Doctorado Becas Chile
+                2019-21191569). We also acknowledge the support of Fondecyt grant 1231724. This work was also
+                funded by ANID - Millennium Science Initiative Program - ICN2021_004 (iHEALTH) as well as
+                ICN17_002 (IMFD), and by the National Center for Artificial Intelligence (CENIA) FB210017,
+                Basal Funds for Centers of Excellence (ANID). The research reported in this publication was
+                supported by funding from King Abdullah University of Science and Technology (KAUST) - Center
+                of Excellence for Generative AI, under award number 5940.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BibTeX: uncomment once the paper is on arXiv (fill in the arXiv id).
+    <section class="section" id="BibTeX">
+      <div class="container is-max-desktop content">
+        <div class="bibtex-header">
+          <h2 class="title">BibTeX</h2>
+          <button class="copy-bibtex-btn" onclick="copyBibTeX()" title="Copy BibTeX to clipboard">
+            <i class="fas fa-copy"></i>
+            <span class="copy-text">Copy</span>
+          </button>
+        </div>
+        <pre id="bibtex-code"><code>@article{messina2026magfindcxr,
+  author  = {Messina, Pablo and Villa, Andr\'es and Sanchez, Karen and Le\'on Alc\'azar, Juan and Hinojosa, Carlos and Besa, Cecilia and Parra, Denis and Soto, Alvaro and Ghanem, Bernard},
+  title   = {{MAGFIND-CXR}: A Multi-Task {VLM} for Multi-View Grounding of Findings and Anatomy in Chest {X}-rays},
+  journal = {arXiv preprint arXiv:XXXX.XXXXX},
+  year    = {2026}
+}</code></pre>
+      </div>
+    </section>
+    -->
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="columns is-centered">
+        <div class="column is-8">
+          <div class="content has-text-centered">
+            <p>
+              This page was built using the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a>,
+              which was adopted from the <a href="https://nerfies.github.io" target="_blank">Nerfies</a> project page.
+              It is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
