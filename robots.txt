@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://pablomessina.github.io/magfind-cxr/sitemap.xml
+Sitemap: https://pablomessina.github.io/magfind-cxr-project-page/sitemap.xml
 

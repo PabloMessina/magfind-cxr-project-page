@@ -1,7 +1,7 @@
 # MAGFIND-CXR project page
 
-Served by GitHub Pages at https://pablomessina.github.io/magfind-cxr/ (repo
-`PabloMessina/magfind-cxr`, Pages from the `main` branch, root folder). The
+Served by GitHub Pages at https://pablomessina.github.io/magfind-cxr-project-page/ (repo
+`PabloMessina/magfind-cxr-project-page`, Pages from the `main` branch, root folder). The
 paper links to this URL at the end of its abstract (`\projectlink` in the
 paper's `main.tex`).
 
